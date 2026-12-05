@@ -1,0 +1,2223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dorothy (도로시) — 주문 제작 핸드메이드 레진 &amp; 비즈 공방</title>
+  <meta name="description" content="Dorothy(도로시)는 하트 쉐이커 키링, 레진 바인더·볼펜, 곰돌이 그립톡, 비즈·원석 목걸이와 팔찌를 1:1 주문 제작하는 핸드메이드 레진 &amp; 비즈 온라인 공방입니다." />
+  <meta name="keywords" content="Dorothy, 도로시, 레진 공방, 비즈 공방, 핸드메이드 키링, 하트 쉐이커 키링, 레진 바인더, 레진 볼펜, 곰돌이 그립톡, 비즈 목걸이, 원석 팔찌, 주문 제작 소품" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://내사이트.vercel.app/" />
+
+  <!-- 카카오톡 · SNS 공유용 Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="Dorothy (도로시)" />
+  <meta property="og:title" content="Dorothy — 주문 제작 핸드메이드 레진 &amp; 비즈 공방" />
+  <meta property="og:description" content="글리터와 파츠 하나하나 손끝으로 담아 완성하는 작은 소품들. 일상에 반짝임을 더해줄 나만의 핸드메이드 소품을 만나보세요." />
+  <meta property="og:url" content="https://내사이트.vercel.app/" />
+  <meta property="og:image" content="https://내사이트.vercel.app/product/20240312_040649.jpg" />
+  <meta property="og:image:alt" content="Dorothy 핸드메이드 레진 바인더와 볼펜, 하트 키링" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dorothy — 주문 제작 핸드메이드 레진 &amp; 비즈 공방" />
+  <meta name="twitter:description" content="글리터와 파츠 하나하나 손끝으로 담아 완성하는 작은 소품들. 카카오톡 오픈채팅 및 인스타그램 DM으로 1:1 주문 제작 문의." />
+  <meta name="twitter:image" content="https://내사이트.vercel.app/product/20240312_040649.jpg" />
+
+  <!-- 브라우저 탭 파비콘 (Dorothy 모노그램) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23F6D5DF'/%3E%3Cstop offset='100%25' stop-color='%23D8C8EA'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-style='italic' font-weight='700' font-size='38' fill='%233A3335'%3ED%3C/text%3E%3C/svg%3E" />
+
+  <!-- 글꼴: Pretendard (본문/제목) + Dancing Script (브랜드명 Dorothy 필기체) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap" />
+
+  <style>
+    :root {
+      /* 기획서 컬러 팔레트 */
+      --bg-cream: #FAF7F2;
+      --bg-white: #FFFFFF;
+      --bg-lavender-soft: #F1EAF8;
+      --accent-lavender: #D8C8EA;
+      --accent-lavender-deep: #7B5EA7;
+      --accent-pink: #F6D5DF;
+      --accent-pink-deep: #B56782;
+      --text-primary: #3A3335;
+      --text-secondary: #685D60;
+      --text-muted: #8C7F83;
+      --line-soft: rgba(58, 51, 53, 0.1);
+      --shadow-soft: 0 14px 36px rgba(58, 51, 53, 0.08);
+      --shadow-hover: 0 22px 48px rgba(123, 94, 167, 0.16);
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --radius-pill: 999px;
+      --nav-height: 76px;
+      --container-max: 1180px;
+      --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      --font-script: "Dancing Script", Georgia, serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--text-primary);
+      background-color: var(--bg-cream);
+      line-height: 1.7;
+      letter-spacing: -0.015em;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+      word-break: keep-all;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section {
+      padding: 112px 0;
+      scroll-margin-top: var(--nav-height);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-lavender-deep);
+      margin-bottom: 14px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 18px;
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--accent-lavender-deep), var(--accent-pink-deep));
+    }
+
+    .section-title {
+      margin: 0 0 18px;
+      font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+      font-weight: 800;
+      line-height: 1.24;
+      letter-spacing: -0.03em;
+      color: var(--text-primary);
+    }
+
+    .section-desc {
+      margin: 0;
+      font-size: clamp(1rem, 1.3vw, 1.1rem);
+      line-height: 1.78;
+      color: var(--text-secondary);
+      max-width: 640px;
+    }
+
+    /* 스크롤 페이드업 애니메이션 */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.16s; }
+    .reveal-delay-3 { transition-delay: 0.24s; }
+
+    /* ========== 상단 고정 헤더 ========== */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--nav-height);
+      z-index: 900;
+      transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+      background-color: rgba(250, 247, 242, 0.68);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .site-header.is-scrolled {
+      background-color: rgba(250, 247, 242, 0.94);
+      box-shadow: 0 6px 24px rgba(58, 51, 53, 0.06);
+      border-bottom-color: var(--line-soft);
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 10px;
+      color: var(--text-primary);
+    }
+
+    .brand-logo-script {
+      font-family: var(--font-script);
+      font-size: 2.15rem;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 0.01em;
+    }
+
+    .brand-logo-sub {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .nav-link {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      position: relative;
+      padding: 6px 0;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--accent-lavender-deep);
+      transition: width 0.25s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.is-active {
+      color: var(--accent-lavender-deep);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.is-active::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      padding: 10px 20px;
+      border-radius: var(--radius-pill);
+      background: var(--accent-lavender);
+      color: var(--text-primary);
+      font-size: 0.9rem;
+      font-weight: 700;
+      transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .nav-cta:hover {
+      background: #cbb6e3;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(123, 94, 167, 0.2);
+    }
+
+    .hamburger-btn {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: none;
+      background: transparent;
+      border-radius: 12px;
+      padding: 0;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      color: var(--text-primary);
+    }
+
+    .hamburger-line {
+      width: 22px;
+      height: 2px;
+      border-radius: 2px;
+      background-color: var(--text-primary);
+      transition: transform 0.28s ease, opacity 0.2s ease;
+    }
+
+    .hamburger-btn[aria-expanded="true"] .hamburger-line:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+    .hamburger-btn[aria-expanded="true"] .hamburger-line:nth-child(2) {
+      opacity: 0;
+    }
+    .hamburger-btn[aria-expanded="true"] .hamburger-line:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .mobile-drawer {
+      position: fixed;
+      top: var(--nav-height);
+      left: 0;
+      right: 0;
+      background: rgba(250, 247, 242, 0.98);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line-soft);
+      box-shadow: 0 16px 36px rgba(58, 51, 53, 0.1);
+      padding: 18px 24px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transform: translateY(-120%);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+      z-index: 880;
+    }
+
+    .mobile-drawer.is-open {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mobile-drawer a {
+      padding: 13px 8px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      border-bottom: 1px solid rgba(58, 51, 53, 0.06);
+    }
+
+    .mobile-drawer a.mobile-cta {
+      margin-top: 12px;
+      border-bottom: none;
+      text-align: center;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, var(--accent-pink), var(--accent-lavender));
+      font-weight: 700;
+      padding: 14px 20px;
+    }
+
+    /* ========== 버튼 공통 ========== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 15px 28px;
+      border-radius: var(--radius-pill);
+      font-size: 0.98rem;
+      font-weight: 700;
+      border: none;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent-lavender);
+      color: var(--text-primary);
+      box-shadow: 0 10px 26px rgba(58, 51, 53, 0.14);
+    }
+
+    .btn-primary:hover {
+      background: #cbb6e3;
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(123, 94, 167, 0.26);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.88);
+      color: var(--text-primary);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 10px 26px rgba(58, 51, 53, 0.1);
+    }
+
+    .btn-secondary:hover {
+      background: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(58, 51, 53, 0.16);
+    }
+
+    .btn-pink {
+      background: var(--accent-pink);
+      color: var(--text-primary);
+      box-shadow: 0 10px 24px rgba(58, 51, 53, 0.1);
+    }
+
+    .btn-pink:hover {
+      background: #f0c2d0;
+      transform: translateY(-2px);
+    }
+
+    .btn-dark {
+      background: var(--text-primary);
+      color: var(--bg-cream);
+      box-shadow: 0 12px 28px rgba(58, 51, 53, 0.22);
+    }
+
+    .btn-dark:hover {
+      background: #4e4447;
+      transform: translateY(-2px);
+    }
+
+    /* ========== 섹션 1: 첫 화면 (메인 배너) ========== */
+    .hero {
+      position: relative;
+      min-height: clamp(620px, 88vh, 840px);
+      padding: calc(var(--nav-height) + 56px) 0 84px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background-color: #efe7df;
+    }
+
+    /* AI 이미지 오른쪽 아래 반짝이 로고가 화면 비율에 관계없이 완전히 잘리도록 크롭 */
+    .hero-bg-wrap {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .hero-bg-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 44% 52%;
+      transform: scale(1.16);
+      transform-origin: 22% 24%;
+      filter: saturate(1.06);
+    }
+
+    /* 감성 크림·플럼 베일로 사진의 반짝임을 살리면서 텍스트 가독성 확보 */
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        radial-gradient(ellipse at center, rgba(250, 247, 242, 0.80) 0%, rgba(250, 247, 242, 0.44) 52%, rgba(58, 51, 53, 0.16) 100%),
+        linear-gradient(180deg, rgba(250, 247, 242, 0.38) 0%, rgba(250, 247, 242, 0.10) 45%, rgba(250, 247, 242, 0.48) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      padding: 7px 18px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(8px);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--accent-lavender-deep);
+      letter-spacing: 0.04em;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 20px rgba(58, 51, 53, 0.06);
+    }
+
+    .hero-brand {
+      display: block;
+      font-family: var(--font-script);
+      font-size: clamp(3.6rem, 8.2vw, 6.2rem);
+      font-weight: 700;
+      line-height: 1.02;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+      text-shadow: 0 4px 24px rgba(255, 255, 255, 0.75);
+    }
+
+    .hero-title {
+      margin: 0 0 22px;
+      font-size: clamp(1.35rem, 2.8vw, 2.15rem);
+      font-weight: 800;
+      line-height: 1.35;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+    }
+
+    .hero-title .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .hero-desc {
+      margin: 0 auto 36px;
+      max-width: 560px;
+      font-size: clamp(1rem, 1.45vw, 1.15rem);
+      font-weight: 500;
+      line-height: 1.8;
+      color: var(--text-primary);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .hero-scroll-hint {
+      position: absolute;
+      bottom: 26px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--text-primary);
+      opacity: 0.72;
+    }
+
+    .hero-scroll-line {
+      width: 1px;
+      height: 28px;
+      background: linear-gradient(180deg, var(--text-primary), transparent);
+      animation: scrollPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes scrollPulse {
+      0%, 100% { transform: scaleY(0.7); opacity: 0.4; }
+      50% { transform: scaleY(1); opacity: 1; }
+    }
+
+    /* ========== 섹션 2: 공방 소개 (크림 아이보리 · 좌우 분할) ========== */
+    .about-section {
+      background-color: var(--bg-cream);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      align-items: center;
+      gap: 68px;
+    }
+
+    .about-photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .about-photo-frame {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      background: #efeae3;
+    }
+
+    .about-photo-frame.is-offset {
+      margin-top: 44px;
+    }
+
+    .about-photo-frame img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .about-photo-frame:hover img {
+      transform: scale(1.045);
+    }
+
+    .about-photo-caption {
+      margin-top: 10px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      padding-left: 4px;
+    }
+
+    .about-text-col {
+      padding-left: 8px;
+    }
+
+    .about-quote {
+      margin-top: 30px;
+      padding-left: 20px;
+      border-left: 3px solid var(--accent-lavender);
+      font-size: 0.98rem;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+
+    .about-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 30px;
+    }
+
+    .about-tag {
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-white);
+      color: var(--text-primary);
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 4px 14px rgba(58, 51, 53, 0.05);
+    }
+
+    /* ========== 섹션 3: 핵심 내용 · 주요 제작 품목 (화이트 · 4열 에디토리얼) ========== */
+    .products-section {
+      background-color: var(--bg-white);
+    }
+
+    .section-head-split {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 52px;
+    }
+
+    .section-head-split .section-title {
+      margin-bottom: 0;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .product-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-thumb {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      background-color: var(--bg-cream);
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 20px;
+    }
+
+    .product-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .product-item:hover .product-thumb img {
+      transform: scale(1.06);
+    }
+
+    .product-index {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      background: rgba(250, 247, 242, 0.88);
+      backdrop-filter: blur(6px);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: 0.04em;
+    }
+
+    .product-name {
+      margin: 0 0 8px;
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .product-desc {
+      margin: 0 0 14px;
+      font-size: 0.94rem;
+      line-height: 1.66;
+      color: var(--text-secondary);
+      flex: 1;
+    }
+
+    .product-price {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--accent-lavender-deep);
+      padding-top: 12px;
+      border-top: 1px solid var(--line-soft);
+    }
+
+    /* ========== 섹션 4: 작업 특징 3가지 (연보라 톤 배경 · 3열) ========== */
+    .features-section {
+      background: linear-gradient(180deg, #F3EDF9 0%, #ECE2F6 100%);
+      position: relative;
+    }
+
+    .features-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 60px;
+    }
+
+    .features-head .eyebrow {
+      justify-content: center;
+    }
+
+    .features-head .section-desc {
+      margin: 0 auto;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 32px;
+    }
+
+    .feature-col {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(8px);
+      border-radius: var(--radius-lg);
+      padding: 40px 32px;
+      box-shadow: 0 12px 30px rgba(123, 94, 167, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .feature-col:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .feature-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      background: linear-gradient(135deg, var(--accent-pink), var(--accent-lavender));
+      color: var(--text-primary);
+    }
+
+    .feature-num {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--accent-lavender-deep);
+      margin-bottom: 8px;
+    }
+
+    .feature-title {
+      margin: 0 0 12px;
+      font-size: 1.28rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .feature-desc {
+      margin: 0;
+      font-size: 0.96rem;
+      line-height: 1.75;
+      color: var(--text-secondary);
+    }
+
+    /* ========== 섹션 5: 작업물 갤러리 (크림 아이보리 · 정사각형 4열) ========== */
+    .gallery-section {
+      background-color: var(--bg-cream);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-item {
+      position: relative;
+      border: none;
+      padding: 0;
+      background: #ece5dc;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 1 / 1;
+      box-shadow: var(--shadow-soft);
+      display: block;
+      width: 100%;
+      text-align: left;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .gallery-item:hover img,
+    .gallery-item:focus-visible img {
+      transform: scale(1.07);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(58, 51, 53, 0) 45%, rgba(58, 51, 53, 0.68) 100%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      padding: 16px;
+      color: #ffffff;
+    }
+
+    .gallery-item:hover .gallery-overlay,
+    .gallery-item:focus-visible .gallery-overlay {
+      opacity: 1;
+    }
+
+    .gallery-caption {
+      font-size: 0.88rem;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    .gallery-zoom-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* ========== 섹션 6: 주문 제작 안내 & Q&A (화이트 · 좌우 비대칭 + 아코디언) ========== */
+    .guide-section {
+      background-color: var(--bg-white);
+    }
+
+    .guide-layout {
+      display: grid;
+      grid-template-columns: 0.82fr 1.18fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .guide-sticky {
+      position: sticky;
+      top: calc(var(--nav-height) + 28px);
+    }
+
+    .guide-note {
+      margin-top: 28px;
+      padding: 20px 24px;
+      border-radius: var(--radius-md);
+      background: var(--bg-cream);
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    .guide-note strong {
+      color: var(--text-primary);
+    }
+
+    .accordion-list {
+      border-top: 2px solid var(--text-primary);
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid var(--line-soft);
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 26px 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      text-align: left;
+      color: var(--text-primary);
+    }
+
+    .accordion-q-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+    }
+
+    .accordion-q-mark {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--accent-lavender-deep);
+      flex-shrink: 0;
+    }
+
+    .accordion-question {
+      font-size: 1.12rem;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+
+    .accordion-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--bg-cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .accordion-item.is-open .accordion-icon {
+      transform: rotate(45deg);
+      background: var(--accent-lavender);
+    }
+
+    .accordion-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .accordion-item.is-open .accordion-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .accordion-panel-inner {
+      overflow: hidden;
+    }
+
+    .accordion-answer {
+      padding: 0 12px 28px 34px;
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.8;
+      color: var(--text-secondary);
+    }
+
+    /* ========== 섹션 7: 주문 문의 배너 (파스텔 핑크 · 연보라 그라데이션) ========== */
+    .contact-section {
+      background-color: var(--bg-cream);
+      padding: 96px 0 112px;
+    }
+
+    .contact-banner {
+      position: relative;
+      overflow: hidden;
+      border-radius: 32px;
+      padding: 76px 40px;
+      text-align: center;
+      background: linear-gradient(135deg, #F6D5DF 0%, #EAD3E9 52%, #D8C8EA 100%);
+      box-shadow: 0 24px 56px rgba(123, 94, 167, 0.16);
+    }
+
+    .contact-banner::before,
+    .contact-banner::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.35);
+      pointer-events: none;
+    }
+
+    .contact-banner::before {
+      width: 280px;
+      height: 280px;
+      top: -110px;
+      left: -80px;
+    }
+
+    .contact-banner::after {
+      width: 240px;
+      height: 240px;
+      bottom: -100px;
+      right: -60px;
+    }
+
+    .contact-banner-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .contact-banner .eyebrow {
+      justify-content: center;
+      color: var(--text-primary);
+    }
+
+    .contact-banner .section-title {
+      margin-bottom: 16px;
+    }
+
+    .contact-banner .section-desc {
+      margin: 0 auto 36px;
+      color: var(--text-primary);
+      opacity: 0.86;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    /* ========== 푸터 ========== */
+    .site-footer {
+      background-color: var(--text-primary);
+      color: rgba(250, 247, 242, 0.86);
+      padding: 64px 0 52px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 28px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(250, 247, 242, 0.14);
+    }
+
+    .footer-brand {
+      font-family: var(--font-script);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--bg-cream);
+      line-height: 1.05;
+      margin-bottom: 8px;
+    }
+
+    .footer-sub {
+      margin: 0;
+      font-size: 0.95rem;
+      color: rgba(250, 247, 242, 0.72);
+    }
+
+    .footer-insta {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 11px 20px;
+      border-radius: var(--radius-pill);
+      background: rgba(250, 247, 242, 0.1);
+      color: var(--bg-cream);
+      font-size: 0.94rem;
+      font-weight: 600;
+      transition: background-color 0.22s ease, transform 0.22s ease;
+    }
+
+    .footer-insta:hover {
+      background: rgba(216, 200, 234, 0.24);
+      transform: translateY(-2px);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: rgba(250, 247, 242, 0.54);
+    }
+
+    /* ========== 갤러리 확대 보기 (라이트박스) ========== */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      background: rgba(33, 28, 30, 0.88);
+      backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+
+    .lightbox.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .lightbox-stage {
+      position: relative;
+      max-width: min(880px, 92vw);
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 76vh;
+      border-radius: 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      object-fit: contain;
+      background: #1f1a1c;
+    }
+
+    .lightbox-caption {
+      color: var(--bg-cream);
+      font-size: 0.96rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .lightbox-close,
+    .lightbox-nav {
+      position: fixed;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(58, 51, 53, 0.72);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .lightbox-close:hover,
+    .lightbox-nav:hover {
+      background: rgba(216, 200, 234, 0.36);
+    }
+
+    .lightbox-close {
+      top: 22px;
+      right: 22px;
+    }
+
+    .lightbox-prev {
+      left: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .lightbox-next {
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    /* ========== 카카오톡 안내 모달 (오픈채팅 링크 미연결 시) ========== */
+    .kakao-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 1250;
+      background: rgba(33, 28, 30, 0.62);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .kakao-modal.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .kakao-modal-box {
+      width: 100%;
+      max-width: 420px;
+      background: var(--bg-cream);
+      border-radius: 26px;
+      padding: 34px 28px 28px;
+      text-align: center;
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.25);
+    }
+
+    .kakao-modal-title {
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .kakao-modal-desc {
+      margin: 0 0 24px;
+      font-size: 0.94rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+    }
+
+    .kakao-modal-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .kakao-modal-actions .btn {
+      width: 100%;
+    }
+
+    /* ========== 반응형 (태블릿 / 모바일) ========== */
+    @media (max-width: 1024px) {
+      .section {
+        padding: 88px 0;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 44px;
+      }
+
+      .about-text-col {
+        padding-left: 0;
+      }
+
+      .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .guide-layout {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .guide-sticky {
+        position: static;
+      }
+    }
+
+    @media (max-width: 768px) {
+      :root {
+        --nav-height: 66px;
+      }
+
+      .nav-desktop {
+        display: none;
+      }
+
+      .hamburger-btn {
+        display: inline-flex;
+      }
+
+      .brand-logo-sub {
+        display: none;
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+
+      .container {
+        padding: 0 18px;
+      }
+
+      .hero {
+        min-height: clamp(580px, 84vh, 760px);
+        padding: calc(var(--nav-height) + 40px) 0 72px;
+      }
+
+      .br-desktop {
+        display: none;
+      }
+
+      .btn {
+        padding: 14px 20px;
+        font-size: 0.92rem;
+        white-space: normal;
+        text-align: center;
+      }
+
+      .hero-bg-img {
+        object-position: 44% 50%;
+        transform: scale(1.18);
+        transform-origin: 20% 24%;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        width: 100%;
+        max-width: 310px;
+        margin: 0 auto;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .about-photos {
+        gap: 14px;
+      }
+
+      .about-photo-frame.is-offset {
+        margin-top: 26px;
+      }
+
+      .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .product-thumb {
+        border-radius: 16px;
+        margin-bottom: 12px;
+      }
+
+      .product-name {
+        font-size: 1.02rem;
+      }
+
+      .product-desc {
+        font-size: 0.86rem;
+        line-height: 1.58;
+      }
+
+      .product-price {
+        font-size: 0.82rem;
+      }
+
+      .feature-col {
+        padding: 28px 22px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .gallery-item {
+        border-radius: 14px;
+      }
+
+      .gallery-overlay {
+        opacity: 1;
+        padding: 10px 12px;
+        background: linear-gradient(180deg, rgba(58, 51, 53, 0) 58%, rgba(58, 51, 53, 0.62) 100%);
+      }
+
+      .gallery-caption {
+        font-size: 0.78rem;
+      }
+
+      .gallery-zoom-badge {
+        display: none;
+      }
+
+      .accordion-trigger {
+        padding: 20px 2px;
+      }
+
+      .accordion-question {
+        font-size: 1rem;
+      }
+
+      .accordion-answer {
+        padding: 0 4px 22px 26px;
+        font-size: 0.92rem;
+      }
+
+      .contact-section {
+        padding: 64px 0 80px;
+      }
+
+      .contact-banner {
+        padding: 52px 22px;
+        border-radius: 24px;
+      }
+
+      .contact-actions {
+        flex-direction: column;
+        max-width: 320px;
+        margin: 0 auto;
+      }
+
+      .contact-actions .btn {
+        width: 100%;
+      }
+
+      .lightbox-nav {
+        width: 40px;
+        height: 40px;
+      }
+
+      .lightbox-prev { left: 10px; }
+      .lightbox-next { right: 10px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .hero-scroll-line { animation: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 상단 고정 내비게이션 -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Dorothy 처음으로 이동">
+        <span class="brand-logo-script">Dorothy</span>
+        <span class="brand-logo-sub">RESIN &amp; BEADS ATELIER</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="주요 메뉴">
+        <a href="#about" class="nav-link">공방 소개</a>
+        <a href="#products" class="nav-link">제작 품목</a>
+        <a href="#features" class="nav-link">작업 특징</a>
+        <a href="#gallery" class="nav-link">갤러리</a>
+        <a href="#guide" class="nav-link">주문 안내</a>
+        <a href="#contact" class="nav-cta">주문 문의</a>
+      </nav>
+
+      <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 모바일 드로어 메뉴 -->
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="모바일 메뉴">
+    <a href="#about">공방 소개</a>
+    <a href="#products">제작 품목</a>
+    <a href="#features">작업 특징</a>
+    <a href="#gallery">갤러리</a>
+    <a href="#guide">주문 안내</a>
+    <a href="#contact" class="mobile-cta">주문 문의하기</a>
+  </nav>
+
+  <main id="top">
+    <!-- 섹션 1: 첫 화면 (메인 배너) -->
+    <section class="hero" aria-label="Dorothy 메인 배너">
+      <div class="hero-bg-wrap" aria-hidden="true">
+        <img
+          src="product/Gemini_Generated_Image_cadgnmcadgnmcadg.jpg"
+          alt="Dorothy 핸드메이드 레진 키링, 바인더, 그립톡, 비즈 목걸이 작업 테이블"
+          class="hero-bg-img"
+        />
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <span class="hero-badge reveal">Handmade Resin &amp; Beads Atelier</span>
+        <span class="hero-brand reveal reveal-delay-1">Dorothy</span>
+        <h1 class="hero-title reveal reveal-delay-1">
+          <span class="sr-only">Dorothy — </span>주문 제작 핸드메이드 레진 &amp; 비즈 공방
+        </h1>
+        <p class="hero-desc reveal reveal-delay-2">
+          글리터와 파츠 하나하나 손끝으로 담아 완성하는 작은 소품들.<br class="br-desktop" />
+          일상에 반짝임을 더해줄 나만의 핸드메이드 소품을 만나보세요.
+        </p>
+        <div class="hero-actions reveal reveal-delay-3">
+          <a href="#contact" class="btn btn-primary js-kakao-btn">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.87 5.37 4.69 6.79-.19.72-.7 2.61-.8 3.01-.12.48.18.47.37.34.15-.1 2.41-1.64 3.39-2.3.76.11 1.54.16 2.35.16 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/>
+            </svg>
+            카카오톡 주문 문의하기
+          </a>
+          <a href="https://www.instagram.com/dorothy_atelier/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            인스타그램 구경하기
+          </a>
+        </div>
+      </div>
+
+      <a href="#about" class="hero-scroll-hint" aria-label="아래로 스크롤">
+        <span>SCROLL</span>
+        <span class="hero-scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- 섹션 2: 공방 소개 (크림 아이보리 · 좌측 2단 감성 사진 + 우측 텍스트) -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-photos">
+            <figure class="reveal" style="margin:0;">
+              <div class="about-photo-frame">
+                <img
+                  src="product/20230913_034940.jpg"
+                  alt="보라색 날개 하트 쉐이커 키링 상세 컷"
+                  style="object-position: center 55%;"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption class="about-photo-caption">보라 날개 하트 쉐이커 키링</figcaption>
+            </figure>
+
+            <figure class="reveal reveal-delay-1" style="margin:0;">
+              <div class="about-photo-frame is-offset">
+                <img
+                  src="product/20240917_133240.jpg"
+                  alt="엔틱 오브제에 걸린 민트 비즈 진주 목걸이"
+                  style="object-position: center 58%;"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption class="about-photo-caption">엔틱 오브제 · 비즈 진주 목걸이</figcaption>
+            </figure>
+          </div>
+
+          <div class="about-text-col reveal reveal-delay-2">
+            <span class="eyebrow">About Dorothy</span>
+            <h2 class="section-title">정성스러운 수작업으로 완성하는<br />세상에 하나뿐인 소품</h2>
+            <p class="section-desc">
+              기성품에서는 느낄 수 없는 섬세한 색감과 반짝임을 수작업으로 빚어냅니다.
+              레진 속 작은 글리터부터 비즈와 원석의 배열까지 꼼꼼하게 배치해 제작합니다.
+            </p>
+            <div class="about-quote">
+              다이어리 꾸미기 소품부터 손에 쥐는 그립톡, 가방에 다는 하트 쉐이커 키링,<br class="br-desktop" />
+              그리고 일상에 은은하게 스며드는 비즈·원석 주얼리까지<br />
+              — 원하는 무드를 담아 한 점씩 완성합니다.
+            </div>
+            <div class="about-tags" aria-label="Dorothy 주요 키워드">
+              <span class="about-tag">#핸드메이드레진</span>
+              <span class="about-tag">#비즈원석주얼리</span>
+              <span class="about-tag">#1대1주문제작</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 섹션 3: 핵심 내용 (주요 제작 품목 · 화이트 배경 · 4열 / 모바일 2열) -->
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-head-split">
+          <div class="reveal">
+            <span class="eyebrow">Handmade Lineup</span>
+            <h2 class="section-title">Dorothy에서 제작하는<br />핸드메이드 라인업</h2>
+          </div>
+          <p class="section-desc reveal reveal-delay-1">
+            원하시는 디자인을 캡처해 문의해 주시면 1:1 상담을 거쳐 정성껏 제작해 드립니다.
+            모든 품목의 가격은 디자인과 구성에 따라 달라지며, 문의 시 상세히 안내해 드립니다.
+          </p>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-item reveal">
+            <div class="product-thumb">
+              <span class="product-index">01</span>
+              <img
+                src="product/20230915_015049.jpg"
+                alt="밤하늘 고양이 하트 쉐이커 키링"
+                style="object-position: center 54%;"
+                loading="lazy"
+              />
+            </div>
+            <h3 class="product-name">하트 쉐이커 키링</h3>
+            <p class="product-desc">영롱한 글리터와 파츠가 움직이는 투명 레진 쉐이커 키링</p>
+            <span class="product-price">가격: 문의 시 안내</span>
+          </article>
+
+          <article class="product-item reveal reveal-delay-1">
+            <div class="product-thumb">
+              <span class="product-index">02</span>
+              <img
+                src="product/20240312_035652.jpg"
+                alt="파스텔 그라데이션 레진 바인더와 하트 키링"
+                style="object-position: 34% 46%;"
+                loading="lazy"
+              />
+            </div>
+            <h3 class="product-name">레진 바인더 &amp; 볼펜</h3>
+            <p class="product-desc">파스텔 펄감과 진주 장식을 더한 커스텀 다이어리 바인더 및 볼펜</p>
+            <span class="product-price">가격: 문의 시 안내</span>
+          </article>
+
+          <article class="product-item reveal reveal-delay-2">
+            <div class="product-thumb">
+              <span class="product-index">03</span>
+              <img
+                src="product/20240917_133426.jpg"
+                alt="민트·그레이 비즈 진주 목걸이 2종"
+                style="object-position: center 62%;"
+                loading="lazy"
+              />
+            </div>
+            <h3 class="product-name">비즈 &amp; 원석 목걸이·팔찌</h3>
+            <p class="product-desc">담수진주와 원석, 은은한 컬러 비즈를 엮어 만든 데일리 주얼리</p>
+            <span class="product-price">가격: 문의 시 안내</span>
+          </article>
+
+          <article class="product-item reveal reveal-delay-3">
+            <div class="product-thumb">
+              <span class="product-index">04</span>
+              <img
+                src="product/20240422_003904.jpg"
+                alt="민트 곰돌이 그립톡 모음"
+                style="object-position: center 55%;"
+                loading="lazy"
+              />
+            </div>
+            <h3 class="product-name">곰돌이 그립톡</h3>
+            <p class="product-desc">입체적인 하트·원형 프레임 속에 귀여운 곰돌이를 담은 스마트톡</p>
+            <span class="product-price">가격: 문의 시 안내</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 섹션 4: 작업 특징 3가지 (연보라 톤 배경 · 3열) -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="features-head reveal">
+          <span class="eyebrow">Why Dorothy</span>
+          <h2 class="section-title">도로시 공방의 작업이 특별한 이유</h2>
+          <p class="section-desc">
+            작은 파츠 하나까지 허투루 놓지 않는 세심한 수작업 과정을 거칩니다.
+            다이어리 꾸미기부터 데일리 패션, 소중한 선물까지 어울리는 디자인을 제안합니다.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-col reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/>
+                <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/>
+              </svg>
+            </div>
+            <div class="feature-num">FEATURE 01</div>
+            <h3 class="feature-title">섬세한 수작업 배치</h3>
+            <p class="feature-desc">
+              레진 내부의 글리터, 자개, 파츠 위치를 하나하나 손으로 조율해 완성합니다.
+            </p>
+          </div>
+
+          <div class="feature-col reveal reveal-delay-1">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+            </div>
+            <div class="feature-num">FEATURE 02</div>
+            <h3 class="feature-title">1:1 상담 기반 주문 제작</h3>
+            <p class="feature-desc">
+              원하시는 디자인 캡처와 취향을 바탕으로 상담 후 맞춤 제작을 진행합니다.
+            </p>
+          </div>
+
+          <div class="feature-col reveal reveal-delay-2">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 12 20 22 4 22 4 12"/>
+                <rect x="2" y="7" width="20" height="5"/>
+                <line x1="12" y1="22" x2="12" y2="7"/>
+                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/>
+                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+              </svg>
+            </div>
+            <div class="feature-num">FEATURE 03</div>
+            <h3 class="feature-title">선물하기 좋은 감성 소품</h3>
+            <p class="feature-desc">
+              일상에 포인트를 주는 키링과 액세서리로 소중한 분을 위한 선물로도 알맞습니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 섹션 5: 작업물 갤러리 (크림 아이보리 · 정사각형 4열 / 모바일 2열 + 클릭 확대 보기) -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-head-split">
+          <div class="reveal">
+            <span class="eyebrow">Work Archive</span>
+            <h2 class="section-title">반짝이는 순간을 담은<br />작업 기록</h2>
+          </div>
+          <p class="section-desc reveal reveal-delay-1">
+            다양한 색감과 무드로 완성된 레진 소품과 비즈·원석 주얼리 작업물입니다.
+            마음에 드는 디자인을 캡처해 문의해 주시면 더욱 빠른 상담이 가능합니다.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button type="button" class="gallery-item reveal" data-src="product/20230913_032159.jpg" data-caption="화이트 날개 하트 쉐이커 키링">
+            <img src="product/20230913_032159.jpg" alt="화이트 날개 하트 쉐이커 키링" style="object-position: center 62%;" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-caption">화이트 날개 하트 쉐이커 키링</span>
+              <span class="gallery-zoom-badge" aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal reveal-delay-1" data-src="product/20230915_015144.jpg" data-caption="timeless 톱니바퀴 하트 쉐이커 키링">
+            <img src="product/20230915_015144.jpg" alt="timeless 톱니바퀴 하트 쉐이커 키링" style="object-position: center 55%;" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-caption">timeless 하트 쉐이커 키링</span>
+              <span class="gallery-zoom-badge" aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal reveal-delay-2" data-src="product/20240312_040649.jpg" data-caption="파스텔 레진 바인더 &amp; 볼펜 2종 세트">
+            <img src="product/20240312_040649.jpg" alt="파스텔 레진 바인더와 볼펜 2종 세트" style="object-position: center 46%;" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-caption">파스텔 바인더 &amp; 볼펜 세트</span>
+              <span class="gallery-zoom-badge" aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal reveal-delay-3" data-src="product/20240312_034633.jpg" data-caption="파스텔 하트 곰돌이 키링 디테일">
+            <img src="product/20240312_034633.jpg" alt="파스텔 하트 곰돌이 키링 근접 사진" style="object-position: center 48%;" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-caption">하트 곰돌이 키링 디테일</span>
+              <span class="gallery-zoom-badge" aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-src="product/20240422_005052.jpg" data-caption="민트 원형 곰돌이 그립톡">
+            <img src="product/20240422_005052.jpg" alt="민트 원형 곰돌이 그립톡" style="object-position: center 56%;" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-caption">민트 원형 곰돌이 그립톡</span>
+              <span class="gallery-zoom-badge" aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal reveal-delay-1" data-src="product/20240422_014822.jpg" data-caption="민트 하트 곰돌이 그립톡">
+            <img src="product/20240422_014822.jpg" alt="민트 하트 곰돌이 그립톡" style="object-position: center 58%;" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-caption">민트 하트 곰돌이 그립톡</span>
+              <span class="gallery-zoom-badge" aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal reveal-delay-2" data-src="product/20240917_133154.jpg" data-caption="엔틱 오브제 화이트 비즈 목걸이">
+            <img src="product/20240917_133154.jpg" alt="엔틱 오브제 위 화이트 비즈 목걸이" style="object-position: center 58%;" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-caption">화이트 비즈 목걸이</span>
+              <span class="gallery-zoom-badge" aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal reveal-delay-3" data-src="product/20241013_181340.jpg" data-caption="비즈·원석 목걸이 레이어드 착용 컷">
+            <img src="product/20241013_181340.jpg" alt="비즈 원석 목걸이 착용 컷" style="object-position: center 36%;" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-caption">비즈 목걸이 레이어드 착용 컷</span>
+              <span class="gallery-zoom-badge" aria-hidden="true">+</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 섹션 6: 주문 제작 안내 및 자주 묻는 질문 (화이트 · 좌우 비대칭 + 아코디언) -->
+    <section class="section guide-section" id="guide">
+      <div class="container">
+        <div class="guide-layout">
+          <div class="guide-sticky reveal">
+            <span class="eyebrow">Order Guide &amp; FAQ</span>
+            <h2 class="section-title">주문 제작 안내</h2>
+            <p class="section-desc">
+              모든 제품은 주문 접수 후 제작이 시작되는 핸드메이드 상품입니다.
+              문의 전 아래 안내 사항을 확인해 주시면 더욱 원활하게 상담받으실 수 있습니다.
+            </p>
+            <div class="guide-note">
+              <strong>빠른 상담 팁</strong><br />
+              갤러리에서 마음에 드는 디자인을 캡처해 함께 보내주시면 원하시는 색감과 파츠 구성을 빠르게 안내해 드립니다.
+            </div>
+          </div>
+
+          <div class="accordion-list reveal reveal-delay-1" id="faqAccordion">
+            <div class="accordion-item is-open">
+              <button type="button" class="accordion-trigger" aria-expanded="true" aria-controls="faq-1">
+                <span class="accordion-q-wrap">
+                  <span class="accordion-q-mark">Q.</span>
+                  <span class="accordion-question">주문은 어떻게 진행되나요?</span>
+                </span>
+                <span class="accordion-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                  </svg>
+                </span>
+              </button>
+              <div class="accordion-panel" id="faq-1">
+                <div class="accordion-panel-inner">
+                  <p class="accordion-answer">
+                    갤러리에서 원하시는 디자인을 캡처하신 후, 카카오톡 오픈채팅 또는 인스타그램 DM으로 보내주시면 상담 및 가격 안내 후 제작에 들어갑니다.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-2">
+                <span class="accordion-q-wrap">
+                  <span class="accordion-q-mark">Q.</span>
+                  <span class="accordion-question">제작 기간은 얼마나 걸리나요?</span>
+                </span>
+                <span class="accordion-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                  </svg>
+                </span>
+              </button>
+              <div class="accordion-panel" id="faq-2">
+                <div class="accordion-panel-inner">
+                  <p class="accordion-answer">
+                    모든 과정이 수작업으로 이루어지며, 주문 확정 후 제작 완료까지 보통 7~10일 정도 소요됩니다.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-3">
+                <span class="accordion-q-wrap">
+                  <span class="accordion-q-mark">Q.</span>
+                  <span class="accordion-question">가격은 어떻게 확인할 수 있나요?</span>
+                </span>
+                <span class="accordion-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                  </svg>
+                </span>
+              </button>
+              <div class="accordion-panel" id="faq-3">
+                <div class="accordion-panel-inner">
+                  <p class="accordion-answer">
+                    선택하시는 파츠, 원석 종류, 디자인 구성에 따라 금액이 달라지므로 문의 시 개별 안내해 드립니다.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 섹션 7: 주문 문의 배너 (파스텔 핑크 · 연보라 그라데이션) -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-banner reveal">
+          <div class="contact-banner-inner">
+            <span class="eyebrow">Order &amp; Contact</span>
+            <h2 class="section-title">나만의 핸드메이드 소품 문의하기</h2>
+            <p class="section-desc">
+              디자인 상담부터 제작 문의까지 편하신 채널로 언제든 메시지를 남겨주세요.<br class="br-desktop" />
+              확인 후 순차적으로 정성껏 답변해 드리겠습니다.
+            </p>
+            <div class="contact-actions">
+              <a href="#contact" class="btn btn-dark js-kakao-btn">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.87 5.37 4.69 6.79-.19.72-.7 2.61-.8 3.01-.12.48.18.47.37.34.15-.1 2.41-1.64 3.39-2.3.76.11 1.54.16 2.35.16 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/>
+                </svg>
+                카카오톡 오픈채팅 문의하기
+              </a>
+              <a href="https://www.instagram.com/dorothy_atelier/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                인스타그램 @dorothy_atelier 바로가기
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">Dorothy</div>
+          <p class="footer-sub">주문 제작 핸드메이드 레진 &amp; 비즈 공방</p>
+        </div>
+
+        <a href="https://www.instagram.com/dorothy_atelier/" target="_blank" rel="noopener noreferrer" class="footer-insta">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          @dorothy_atelier
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; Dorothy. All rights reserved.</span>
+        <span>모든 제품은 1:1 상담을 통해 수작업으로 주문 제작됩니다.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 갤러리 확대 보기 라이트박스 -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="작업물 이미지 확대 보기" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="닫기">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="이전 사진">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+    <div class="lightbox-stage">
+      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="다음 사진">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <!-- 카카오톡 오픈채팅 링크 준비 안내 모달 -->
+  <div class="kakao-modal" id="kakaoModal" role="dialog" aria-modal="true" aria-labelledby="kakaoModalTitle" hidden>
+    <div class="kakao-modal-box">
+      <h3 class="kakao-modal-title" id="kakaoModalTitle">카카오톡 오픈채팅 문의 안내</h3>
+      <p class="kakao-modal-desc">
+        카카오톡 오픈채팅 링크가 아직 연결되지 않았습니다.<br />
+        인스타그램 <strong>@dorothy_atelier</strong> DM으로도<br />
+        빠르게 1:1 주문 제작 상담을 받아보실 수 있습니다.
+      </p>
+      <div class="kakao-modal-actions">
+        <a href="https://www.instagram.com/dorothy_atelier/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          인스타그램 DM으로 문의하기
+        </a>
+        <button type="button" class="btn btn-secondary" id="kakaoModalClose">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      /*
+       * ★ 카카오톡 오픈채팅 주소 설정 ★
+       * 실제 오픈채팅 링크가 생기면 아래 따옴표 안에 주소만 넣어 주세요.
+       * 예: const KAKAO_OPENCHAT_URL = "https://open.kakao.com/o/xxxxxxxx";
+       */
+      const KAKAO_OPENCHAT_URL = "";
+
+      /* 1. 상단 헤더 스크롤 상태 & 모바일 햄버거 메뉴 */
+      const header = document.getElementById("siteHeader");
+      const hamburgerBtn = document.getElementById("hamburgerBtn");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+
+      function onScrollHeader() {
+        if (window.scrollY > 24) {
+          header.classList.add("is-scrolled");
+        } else {
+          header.classList.remove("is-scrolled");
+        }
+      }
+      window.addEventListener("scroll", onScrollHeader, { passive: true });
+      onScrollHeader();
+
+      function setDrawer(open) {
+        hamburgerBtn.setAttribute("aria-expanded", String(open));
+        hamburgerBtn.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
+        mobileDrawer.classList.toggle("is-open", open);
+      }
+
+      hamburgerBtn.addEventListener("click", function () {
+        const isOpen = hamburgerBtn.getAttribute("aria-expanded") === "true";
+        setDrawer(!isOpen);
+      });
+
+      mobileDrawer.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          setDrawer(false);
+        });
+      });
+
+      /* 2. 메뉴 클릭 시 섹션 부드러운 이동 & 활성 섹션 표시 */
+      document.querySelectorAll('a[href^="#"]:not(.js-kakao-btn)').forEach(function (anchor) {
+        anchor.addEventListener("click", function (e) {
+          const href = anchor.getAttribute("href");
+          if (!href || href === "#") return;
+          const target = document.querySelector(href);
+          if (!target) return;
+          e.preventDefault();
+          const navH = header ? header.offsetHeight : 0;
+          const top = href === "#top" ? 0 : target.getBoundingClientRect().top + window.scrollY - navH + 2;
+          window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+          history.replaceState(null, "", href);
+        });
+      });
+
+      const navLinks = Array.from(document.querySelectorAll(".nav-desktop .nav-link"));
+      const observedSections = navLinks
+        .map(function (link) { return document.querySelector(link.getAttribute("href")); })
+        .filter(Boolean);
+
+      if ("IntersectionObserver" in window && observedSections.length) {
+        const navObserver = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                const id = "#" + entry.target.id;
+                navLinks.forEach(function (link) {
+                  link.classList.toggle("is-active", link.getAttribute("href") === id);
+                });
+              }
+            });
+          },
+          { rootMargin: "-35% 0px -55% 0px" }
+        );
+        observedSections.forEach(function (sec) { navObserver.observe(sec); });
+      }
+
+      /* 3. 스크롤 페이드업 애니메이션 */
+      const revealEls = Array.from(document.querySelectorAll(".reveal"));
+      function revealInView() {
+        const vh = window.innerHeight || document.documentElement.clientHeight;
+        revealEls.forEach(function (el) {
+          if (el.classList.contains("is-visible")) return;
+          const rect = el.getBoundingClientRect();
+          if (rect.top < vh + 40 && rect.bottom > -40) {
+            el.classList.add("is-visible");
+          }
+        });
+      }
+      if ("IntersectionObserver" in window) {
+        const revealObserver = new IntersectionObserver(
+          function (entries, observer) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.01, rootMargin: "0px 0px 40px 0px" }
+        );
+        revealEls.forEach(function (el) { revealObserver.observe(el); });
+        window.addEventListener("scroll", revealInView, { passive: true });
+        revealInView();
+      } else {
+        revealEls.forEach(function (el) { el.classList.add("is-visible"); });
+      }
+
+      /* 4. Q&A 아코디언 */
+      const accordionItems = document.querySelectorAll("#faqAccordion .accordion-item");
+      accordionItems.forEach(function (item) {
+        const trigger = item.querySelector(".accordion-trigger");
+        trigger.addEventListener("click", function () {
+          const isOpen = item.classList.contains("is-open");
+          accordionItems.forEach(function (other) {
+            other.classList.remove("is-open");
+            other.querySelector(".accordion-trigger").setAttribute("aria-expanded", "false");
+          });
+          if (!isOpen) {
+            item.classList.add("is-open");
+            trigger.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+
+      /* 5. 갤러리 라이트박스 (이미지 클릭 확대 보기) */
+      const galleryButtons = Array.from(document.querySelectorAll("#galleryGrid .gallery-item"));
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightboxImg");
+      const lightboxCaption = document.getElementById("lightboxCaption");
+      const lightboxClose = document.getElementById("lightboxClose");
+      const lightboxPrev = document.getElementById("lightboxPrev");
+      const lightboxNext = document.getElementById("lightboxNext");
+      let currentIdx = 0;
+
+      function renderLightbox(idx) {
+        currentIdx = (idx + galleryButtons.length) % galleryButtons.length;
+        const btn = galleryButtons[currentIdx];
+        lightboxImg.src = btn.dataset.src;
+        lightboxImg.alt = btn.dataset.caption || "작업물 확대 이미지";
+        lightboxCaption.textContent = btn.dataset.caption || "";
+      }
+
+      function openLightbox(idx) {
+        renderLightbox(idx);
+        lightbox.hidden = false;
+        requestAnimationFrame(function () {
+          lightbox.classList.add("is-open");
+        });
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("is-open");
+        document.body.style.overflow = "";
+        setTimeout(function () {
+          if (!lightbox.classList.contains("is-open")) {
+            lightbox.hidden = true;
+          }
+        }, 280);
+      }
+
+      galleryButtons.forEach(function (btn, idx) {
+        btn.addEventListener("click", function () { openLightbox(idx); });
+      });
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightboxPrev.addEventListener("click", function () { renderLightbox(currentIdx - 1); });
+      lightboxNext.addEventListener("click", function () { renderLightbox(currentIdx + 1); });
+      lightbox.addEventListener("click", function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      /* 6. 카카오톡 오픈채팅 버튼 처리 */
+      const kakaoModal = document.getElementById("kakaoModal");
+      const kakaoModalClose = document.getElementById("kakaoModalClose");
+      const kakaoBtns = document.querySelectorAll(".js-kakao-btn");
+
+      function openKakaoModal() {
+        kakaoModal.hidden = false;
+        requestAnimationFrame(function () {
+          kakaoModal.classList.add("is-open");
+        });
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeKakaoModal() {
+        kakaoModal.classList.remove("is-open");
+        document.body.style.overflow = "";
+        setTimeout(function () {
+          if (!kakaoModal.classList.contains("is-open")) {
+            kakaoModal.hidden = true;
+          }
+        }, 250);
+      }
+
+      kakaoBtns.forEach(function (btn) {
+        if (KAKAO_OPENCHAT_URL) {
+          btn.href = KAKAO_OPENCHAT_URL;
+          btn.target = "_blank";
+          btn.rel = "noopener noreferrer";
+        } else {
+          btn.addEventListener("click", function (e) {
+            e.preventDefault();
+            openKakaoModal();
+          });
+        }
+      });
+
+      kakaoModalClose.addEventListener("click", closeKakaoModal);
+      kakaoModal.addEventListener("click", function (e) {
+        if (e.target === kakaoModal) closeKakaoModal();
+      });
+
+      /* 키보드 ESC / 방향키 지원 */
+      document.addEventListener("keydown", function (e) {
+        if (lightbox.classList.contains("is-open")) {
+          if (e.key === "Escape") closeLightbox();
+          if (e.key === "ArrowLeft") renderLightbox(currentIdx - 1);
+          if (e.key === "ArrowRight") renderLightbox(currentIdx + 1);
+        } else if (kakaoModal.classList.contains("is-open") && e.key === "Escape") {
+          closeKakaoModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
